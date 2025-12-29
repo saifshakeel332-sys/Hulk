@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Cinematix AI - Pro Video Creator",
+  "description": "A powerful all-in-one AI video creation tool supporting hyper-realistic Sora 2 and smooth motion Veo 3 models. Generate cinematic 4K videos from text or images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
